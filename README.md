@@ -10,12 +10,17 @@
   幸福の秘密は自由、自由の秘密は勇気、勇気の秘密は信仰。果敢に挑戦し、難しくても正しい道を選ぶ。🌃
 </p>
 
-## 作ったもの
 
-- [TabiFrame AI](https://tabiframe-ai-krydenz.krydenz.chatgpt.site) — 旅の行程と Vlog の撮影リストをまとめるツール
-- [MY AWS HUB](https://aws-clf-c02-notes-zh-cn.krydenz.chatgpt.site) — AWS の実践と CLF-C02 の学習ノート
-- [AIとともに成長した一年](https://year-end-defense-studio.krydenz.chatgpt.site) — AI を使った学びと制作の振り返り
+## 学歴
+
+<p><img src="./assets/neu.svg" alt="" width="26" height="26" align="absmiddle"> <strong>2017</strong> · 中国・東北大学 ソフトウェア学院 卒業</p>
+<p><img src="./assets/meiji.svg" alt="" width="26" height="26" align="absmiddle"> <strong>2023</strong> · 明治大学大学院 理工学研究科 情報科学専攻 修了</p>
 
 ## リンク
 
-[ブログ · 追忆逝水年华](https://krydenz.github.io/) · [メール](mailto:mikezhuchenzheng@gmail.com)
+- [ブログ · 追忆逝水年华](https://krydenz.github.io/)
+- [WakaTime · @HaruYuki](https://wakatime.com/@HaruYuki)
+- [サイト一覧（本人のみ）](https://codex-sites.krydenz.chatgpt.site/directory/)
+- [AWS 認定バッジ](https://aws-clf-c02-notes-zh-cn.krydenz.chatgpt.site/badges/)
+
+連絡先 · [メール](mailto:mikezhuchenzheng@gmail.com)
